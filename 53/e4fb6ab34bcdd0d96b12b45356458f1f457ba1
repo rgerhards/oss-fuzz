@@ -1,0 +1,23 @@
+projects/rsyslog/Dockerfile
+  s_37552216fce93e::t_e4593ec11f86fd 1-25
+projects/rsyslog/build.sh
+  s_37552216fce93e::t_49afc08a2587db 1-18
+projects/rsyslog/project.yaml
+  s_37552216fce93e::t_1139e7bf5e3580 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "53e4fb6ab34bcdd0d96b12b45356458f1f457ba1",
+  "prompts": {},
+  "sessions": {
+    "s_37552216fce93e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "faadbb08-66df-570f-a859-dc21df79d14a",
+        "model": "unknown"
+      },
+      "human_author": "Rainer Gerhards <rgerhards@adiscon.com>"
+    }
+  }
+}
